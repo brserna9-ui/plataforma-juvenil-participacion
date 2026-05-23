@@ -2,7 +2,21 @@
 
 Este repositorio será utilizado para construir progresivamente un proyecto pedagógico sobre participación juvenil, transparencia, control ciudadano y tecnología.
 
-## Advertencia
+## Advertencia 
+
+NOMBRE DEL ESTUDIENTE: Breyner y Fercho
+NOMBRE DE LA PLATAFORMA
+Plataforma juvenil de participacíon 
+PROPOSITO
+aprender como la tecnologia apoya ejerciocios pedagogicos de participación juvenil transparecia y trazabilidad
+
+##Reglas del ciudadano
+-no usar datos reales 
+-no usar cedulas 
+-no usar imformación sensible 
+-no usar candidatos reales
+-no presentar datos como oficiales o reales 
+-
 
 Este proyecto es únicamente académico.
 
