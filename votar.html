@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Voto pedagógico - PJP</title>
+</head>
+<body>
+    <div class="site-container">
+        <header>
+            <div class="brand">PJP</div>
+            <h1>Voto pedagógico</h1>
+        </header>
+
+        <p class="lead">
+            Ejercicio académico de simulación. Usa solo identificadores ficticios
+            (por ejemplo EST-001). No uses cédulas, nombres reales ni datos sensibles.
+        </p>
+
+        <p><a class="btn btn-enlace" href="index.html">Volver al inicio</a></p>
+
+        <main>
+            <section class="formulario-candidato seccion-voto">
+                <h2>Registrar voto ficticio</h2>
+
+                <p>
+                    Cada identificación ficticia solo puede votar una vez en esta práctica.
+                </p>
+
+                <input id="identificacionVoto" type="text" placeholder="Identificación ficticia (ej. EST-001)">
+                <select id="candidatoVoto">
+                    <option value="">Selecciona un perfil guardado</option>
+                </select>
+
+                <button id="btnRegistrarVoto" type="button">Registrar voto pedagógico</button>
+
+                <p id="mensajeVoto"></p>
+            </section>
+
+            <section class="lista-candidatos">
+                <h2>Votos registrados (práctica)</h2>
+                <div id="contenedorVotos"></div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Programadores para la Paz - Módulo 3</p>
+            <p class="footer-note">Simulación educativa. No es una elección real.</p>
+        </footer>
+
+        <script src="votar.js"></script>
+    </div>
+</body>
+</html>

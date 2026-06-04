@@ -64,6 +64,59 @@ p{color:var(--muted);margin:12px 0}
   max-width:72ch;
 }
 .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;box-shadow:0 8px 20px rgba(11,108,255,0.12)}
+.btn-enlace{margin-bottom:8px}
+.seccion-voto select{
+  display:block;
+  width:100%;
+  margin-top:14px;
+  padding:12px 14px;
+  border:1px solid rgba(15,23,42,0.12);
+  border-radius:10px;
+  font:inherit;
+  font-size:15px;
+  color:var(--text);
+  background:#fafbff;
+}
+.seccion-voto select:focus{
+  outline:none;
+  border-color:rgba(11,108,255,0.45);
+  box-shadow:0 0 0 3px rgba(11,108,255,0.12);
+  background:#fff;
+}
+#btnRegistrarVoto{
+  display:inline-block;
+  margin-top:18px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#3d8bff);
+  color:#fff;
+  font:inherit;
+  font-weight:600;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(11,108,255,0.18);
+}
+#mensajeVoto{
+  margin-top:14px;
+  min-height:0;
+  font-size:15px;
+}
+#mensajeVoto:not(:empty){
+  padding:12px 14px;
+  border-radius:10px;
+  background:rgba(11,108,255,0.08);
+  border-left:4px solid var(--accent);
+  color:var(--text);
+}
+.mensaje-vacio{
+  padding:12px 14px;
+  border-radius:10px;
+  background:rgba(15,23,42,0.03);
+  border:1px dashed rgba(15,23,42,0.12);
+  color:var(--muted);
+  font-size:14px;
+}
 
 /* Clase 27 — sección interactiva */
 section:has(#btnMensaje){
