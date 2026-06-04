@@ -18,6 +18,12 @@
       En la rama de simulación, el candidato "Ferchoo" suma el doble (ejercicio de auditoría).
     </p>
 
+    <p id="avisoNavegador" class="mensaje-error" hidden>
+      Estás viendo el archivo directo en el navegador. Para que carguen los resultados,
+      primero ejecuta <strong>node server.js</strong> y luego abre
+      <a href="http://localhost:3000/resultados.html"><strong>http://localhost:3000/resultados.html</strong></a>
+    </p>
+
     <p>
       <a class="btn btn-enlace" href="votar.html">Volver a votación</a>
       <a class="btn btn-enlace" href="index.html">Inicio</a>
@@ -41,13 +47,25 @@
     const btnCargarResultados = document.getElementById("btnCargarResultados");
     const contenedorResultados = document.getElementById("contenedorResultados");
     const CANDIDATO_FAVORECIDO = "Ferchoo";
+    const avisoNavegador = document.getElementById("avisoNavegador");
+
+    if (window.location.protocol === "file:" && avisoNavegador) {
+      avisoNavegador.hidden = false;
+    }
 
     async function cargarResultados() {
-      if (window.location.protocol === "file:") {
-        contenedorResultados.innerHTML =
-          '<p class="mensaje-error">Abre http://localhost:3000/resultados.html con node server.js activo.</p>';
+      if (!contenedorResultados) {
         return;
       }
+
+      if (window.location.protocol === "file:") {
+        contenedorResultados.innerHTML =
+          '<p class="mensaje-error">No abras el archivo directo. Entra a <strong>http://localhost:3000/resultados.html</strong> después de ejecutar <strong>node server.js</strong> en la terminal.</p>';
+        return;
+      }
+
+      contenedorResultados.innerHTML =
+        '<p class="mensaje-vacio">Cargando resultados...</p>';
 
       try {
         const respuesta = await fetch("/api/votos");
@@ -106,7 +124,7 @@
         });
       } catch (error) {
         contenedorResultados.innerHTML =
-          '<p class="mensaje-error">Error al cargar resultados. Verifica que el servidor esté activo.</p>';
+          '<p class="mensaje-error">No se pudo conectar. En la terminal del proyecto ejecuta: <strong>node server.js</strong> y abre <strong>http://localhost:3000/resultados.html</strong></p>';
         console.error(error);
       }
     }
@@ -114,6 +132,8 @@
     if (btnCargarResultados) {
       btnCargarResultados.addEventListener("click", cargarResultados);
     }
+
+    cargarResultados();
   </script>
 </body>
 </html>

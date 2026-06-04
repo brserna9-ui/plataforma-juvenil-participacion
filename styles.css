@@ -135,12 +135,121 @@ p{color:var(--muted);margin:12px 0}
 .seccion-resultados > h2{
   margin-top:0;
 }
+#contenedorResultados{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:16px;
+  margin-top:8px;
+}
 .aviso-simulacion{
   display:block;
   margin-top:6px;
   font-size:13px;
   font-weight:600;
   color:#b45309;
+}
+
+/* Tablero de resultados */
+.pagina-tablero .enlaces-tablero{
+  margin-bottom:20px;
+}
+.pagina-tablero .btn-enlace + .btn-enlace{
+  margin-left:8px;
+}
+.seccion-tablero > h2{
+  margin-top:0;
+  margin-bottom:12px;
+}
+.seccion-resumen{
+  margin-bottom:18px;
+}
+#btnCargarTablero{
+  display:inline-block;
+  margin-bottom:18px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#3d8bff);
+  color:#fff;
+  font:inherit;
+  font-weight:600;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(11,108,255,0.18);
+  transition:transform 0.15s ease,box-shadow 0.15s ease;
+}
+#btnCargarTablero:hover{
+  transform:translateY(-1px);
+  box-shadow:0 10px 24px rgba(11,108,255,0.24);
+}
+#btnCargarTablero:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+}
+.resumen-general .tarjeta-guardada{
+  background:linear-gradient(135deg,rgba(11,108,255,0.08),rgba(106,158,255,0.12));
+  border-color:rgba(11,108,255,0.2);
+}
+.resumen-general p{
+  margin:8px 0;
+  font-size:15px;
+  color:var(--text);
+}
+.resumen-general p strong{
+  color:var(--accent);
+}
+.contenedor-tablero{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+  gap:18px;
+}
+.contenedor-tablero > p{
+  grid-column:1 / -1;
+  padding:14px 16px;
+  border-radius:10px;
+  background:rgba(15,23,42,0.03);
+  border:1px dashed rgba(15,23,42,0.12);
+  color:var(--muted);
+}
+.contenedor-tablero .tarjeta-guardada{
+  display:flex;
+  flex-direction:column;
+}
+.contenedor-tablero .tarjeta-guardada h3{
+  margin:0 0 10px;
+  font-size:17px;
+  color:var(--text);
+}
+.contenedor-tablero .tarjeta-guardada p{
+  margin:6px 0;
+  font-size:14px;
+  line-height:1.45;
+}
+.contenedor-tablero .tarjeta-guardada p strong{
+  color:var(--text);
+}
+.barra-resultado{
+  margin-top:14px;
+  height:30px;
+  background:rgba(15,23,42,0.08);
+  border-radius:999px;
+  overflow:hidden;
+  border:1px solid rgba(15,23,42,0.06);
+}
+.barra-porcentaje{
+  height:100%;
+  min-width:48px;
+  padding:0 12px;
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  background:linear-gradient(90deg,var(--accent),#6a9eff);
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  border-radius:999px;
+  box-shadow:0 4px 12px rgba(11,108,255,0.25);
+  transition:width 0.45s ease;
 }
 
 /* Clase 27 — sección interactiva */
@@ -460,6 +569,13 @@ section:has(#btnMensaje) h2{
   .lista-candidatos{padding:18px}
   #contenedorCandidatosGuardados{
     grid-template-columns:1fr;
+  }
+  .contenedor-tablero{
+    grid-template-columns:1fr;
+  }
+  .pagina-tablero .btn-enlace{
+    display:inline-block;
+    margin:0 8px 8px 0;
   }
 }
 
