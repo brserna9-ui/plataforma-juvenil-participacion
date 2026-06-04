@@ -227,6 +227,138 @@ section:has(#btnMensaje) h2{
   color:var(--accent);
 }
 
+/* Formulario y perfiles guardados (API) */
+.formulario-candidato,
+.lista-candidatos{
+  margin-top:18px;
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:24px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+  border:1px solid rgba(15,23,42,0.04);
+}
+.formulario-candidato > h2,
+.lista-candidatos > h2{
+  margin-top:0;
+  margin-bottom:8px;
+}
+.formulario-candidato > p,
+.lista-candidatos > p{
+  margin-top:0;
+  font-size:15px;
+  max-width:72ch;
+}
+.formulario-candidato input,
+.formulario-candidato textarea{
+  display:block;
+  width:100%;
+  margin-top:14px;
+  padding:12px 14px;
+  border:1px solid rgba(15,23,42,0.12);
+  border-radius:10px;
+  font:inherit;
+  font-size:15px;
+  color:var(--text);
+  background:#fafbff;
+  transition:border-color 0.15s ease,box-shadow 0.15s ease;
+}
+.formulario-candidato input::placeholder,
+.formulario-candidato textarea::placeholder{
+  color:#94a3b8;
+}
+.formulario-candidato input:focus,
+.formulario-candidato textarea:focus{
+  outline:none;
+  border-color:rgba(11,108,255,0.45);
+  box-shadow:0 0 0 3px rgba(11,108,255,0.12);
+  background:#fff;
+}
+.formulario-candidato textarea{
+  resize:vertical;
+  min-height:96px;
+}
+#btnGuardarCandidato{
+  display:inline-block;
+  margin-top:18px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#3d8bff);
+  color:#fff;
+  font:inherit;
+  font-weight:600;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(11,108,255,0.18);
+  transition:transform 0.15s ease,box-shadow 0.15s ease;
+}
+#btnGuardarCandidato:hover{
+  transform:translateY(-1px);
+  box-shadow:0 10px 24px rgba(11,108,255,0.24);
+}
+#btnGuardarCandidato:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:3px;
+}
+#mensajeGuardado{
+  margin-top:14px;
+  min-height:0;
+  font-size:15px;
+}
+#mensajeGuardado:not(:empty){
+  padding:12px 14px;
+  border-radius:10px;
+  background:rgba(11,108,255,0.08);
+  border-left:4px solid var(--accent);
+  color:var(--text);
+}
+.mensaje-error{
+  padding:12px 14px;
+  border-radius:10px;
+  background:rgba(220,38,38,0.08);
+  border-left:4px solid #dc2626;
+  color:var(--text);
+  font-size:14px;
+}
+#contenedorCandidatosGuardados{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:16px;
+  margin-top:18px;
+}
+#contenedorCandidatosGuardados:empty::before{
+  content:"Aún no hay perfiles guardados. Usa el formulario de arriba para crear uno ficticio.";
+  display:block;
+  padding:16px 18px;
+  border-radius:10px;
+  background:rgba(15,23,42,0.03);
+  border:1px dashed rgba(15,23,42,0.12);
+  color:var(--muted);
+  font-size:14px;
+  grid-column:1 / -1;
+}
+.tarjeta-guardada{
+  background:linear-gradient(180deg,#fafbff,#fff);
+  border:1px solid rgba(15,23,42,0.08);
+  border-radius:var(--radius);
+  padding:16px 18px;
+  box-shadow:0 4px 12px rgba(15,23,42,0.04);
+}
+.tarjeta-guardada h3{
+  margin:0 0 10px;
+  font-size:16px;
+  color:var(--text);
+}
+.tarjeta-guardada p{
+  margin:6px 0;
+  font-size:14px;
+  line-height:1.5;
+  color:var(--muted);
+}
+.tarjeta-guardada p strong{
+  color:var(--text);
+}
+
 .footer{
   margin-top:36px;
   padding-top:18px;
@@ -246,6 +378,11 @@ section:has(#btnMensaje) h2{
     grid-template-columns:1fr;
   }
   .seccion-candidatos{padding:18px}
+  .formulario-candidato,
+  .lista-candidatos{padding:18px}
+  #contenedorCandidatosGuardados{
+    grid-template-columns:1fr;
+  }
 }
 
 /* Utility */

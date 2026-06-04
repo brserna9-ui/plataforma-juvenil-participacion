@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1780579390141,
+    "nombre": "Test",
+    "rol": "Rol",
+    "propuesta": "Propuesta",
+    "estado": "Perfil de práctica académica"
+  },
+  {
+    "id": 1780579580563,
+    "nombre": "Juaquim",
+    "rol": "Presidente",
+    "propuesta": "Mejorar las oportunidades laborales con el fraquinn",
+    "estado": "Perfil de práctica académica"
+  },
+  {
+    "id": 1780579659463,
+    "nombre": "Ferchoo",
+    "rol": "Campesino",
+    "propuesta": "Todo depende del Campo mas para los campesinos",
+    "estado": "Perfil de práctica académica"
+  }
+]
