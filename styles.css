@@ -117,6 +117,31 @@ p{color:var(--muted);margin:12px 0}
   color:var(--muted);
   font-size:14px;
 }
+.seccion-resultados #btnCargarResultados{
+  display:inline-block;
+  margin-top:8px;
+  margin-bottom:16px;
+  padding:10px 20px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#3d8bff);
+  color:#fff;
+  font:inherit;
+  font-weight:600;
+  font-size:15px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(11,108,255,0.18);
+}
+.seccion-resultados > h2{
+  margin-top:0;
+}
+.aviso-simulacion{
+  display:block;
+  margin-top:6px;
+  font-size:13px;
+  font-weight:600;
+  color:#b45309;
+}
 
 /* Clase 27 — sección interactiva */
 section:has(#btnMensaje){
